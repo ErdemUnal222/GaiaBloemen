@@ -1,6 +1,10 @@
+# dependencies
+node_modules
+# build
+dist
+build
+# env
+.env
+.env.*
+# OS
 .DS_Store
-/node_modules/
-
-# React Router
-/.react-router/
-/build/
