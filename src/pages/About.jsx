@@ -46,9 +46,9 @@ export default function About() {
           </div>
           <div className="grid-auto">
             {[
-              { icon: '🌱', label: 'Naturel', text: 'Fleurs de saison, sans traitement, séchées à l'air libre.' },
-              { icon: '✋', label: 'Artisanal', text: 'Pas de machines. Chaque bouquet est assemblé à la main.' },
-              { icon: '💚', label: 'Engagé', text: 'Derrière chaque bouquet, une histoire. Nous aidons à raconter la vôtre.' },
+              { icon: '🌱', label: 'Naturel', text: "Fleurs de saison, sans traitement, séchées à l'air libre." },
+              { icon: '✋', label: 'Artisanal', text: "Pas de machines. Chaque bouquet est assemblé à la main." },
+              { icon: '💚', label: 'Engagé', text: "Derrière chaque bouquet, une histoire. Nous aidons à raconter la vôtre." },
             ].map(({ icon, label, text }) => (
               <div key={label} className="card" style={{ padding: '1.75rem', textAlign: 'center' }}>
                 <div style={{ fontSize: '2.5rem', marginBottom: '0.75rem' }}>{icon}</div>

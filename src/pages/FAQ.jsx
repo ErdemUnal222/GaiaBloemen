@@ -3,11 +3,11 @@ import { useState } from 'react';
 const QUESTIONS = [
   {
     q: 'Combien de temps durent les fleurs séchées ?',
-    a: 'Bien conservées — à l\'abri de la lumière directe et de l\'humidité — les fleurs séchées restent belles pendant 1 à 3 ans. Certaines espèces comme la lavande ou le pampas tiennent encore plus longtemps.',
+    a: "Bien conservées — à l'abri de la lumière directe et de l'humidité — les fleurs séchées restent belles pendant 1 à 3 ans. Certaines espèces comme la lavande ou le pampas tiennent encore plus longtemps.",
   },
   {
     q: 'Puis-je commander un bouquet sur mesure ?',
-    a: 'Absolument. Contactez-nous via le formulaire et indiquez vos préférences de couleurs, l\'occasion et votre budget. Nous vous ferons une proposition personnalisée.',
+    a: "Absolument. Contactez-nous via le formulaire et indiquez vos préférences de couleurs, l'occasion et votre budget. Nous vous ferons une proposition personnalisée.",
   },
   {
     q: 'Livrez-vous en dehors de la Belgique ?',
@@ -15,15 +15,15 @@ const QUESTIONS = [
   },
   {
     q: 'Comment entretenir les fleurs séchées ?',
-    a: 'Ne les mettez pas dans l\'eau. Évitez la lumière directe du soleil et les pièces humides comme la salle de bain. Dépoussiérez doucement avec un sèche-cheveux en position froid et basse vitesse.',
+    a: "Ne les mettez pas dans l'eau. Évitez la lumière directe du soleil et les pièces humides comme la salle de bain. Dépoussiérez doucement avec un sèche-cheveux en position froid et basse vitesse.",
   },
   {
     q: 'Vos produits sont-ils adaptés comme cadeaux ?',
-    a: 'Tout à fait. Nous proposons un emballage cadeau et pouvons ajouter un message personnalisé. Idéal pour un anniversaire, une pendaison de crémaillère ou simplement comme attention.',
+    a: "Tout à fait. Nous proposons un emballage cadeau et pouvons ajouter un message personnalisé. Idéal pour un anniversaire, une pendaison de crémaillère ou simplement comme attention.",
   },
   {
     q: 'Puis-je récupérer ma commande sur place ?',
-    a: 'Oui, le retrait est possible sur rendez-vous. Contactez-nous pour convenir d\'un moment.',
+    a: "Oui, le retrait est possible sur rendez-vous. Contactez-nous pour convenir d'un moment.",
   },
 ];
 
@@ -50,7 +50,7 @@ export default function FAQ() {
       <section className="hero" style={{ minHeight: '36vh' }}>
         <div className="hero__content">
           <h1>Questions fréquentes</h1>
-          <p>Votre question n'est pas là ? Contactez-nous directement.</p>
+          <p>{"Votre question n'est pas là ? Contactez-nous directement."}</p>
         </div>
       </section>
 
