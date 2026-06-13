@@ -1,24 +1,31 @@
-// src/app/router.jsx
-import { createBrowserRouter } from "react-router-dom";
+import { createBrowserRouter } from 'react-router-dom';
 
-import Home from "./pages/Home.jsx";
-import Shop from "./pages/Shop";
-import ProductDetails from "./pages/ProductDetails.jsx";
+import RootLayout    from './layouts/RootLayout.jsx';
+import ErrorBoundary from './pages/ErrorBoundary.jsx';
+import NotFound      from './pages/NotFound.jsx';
 
-import RootLayout from "./layouts/RootLayout.jsx";
-import NotFound from "./pages/NotFound.jsx";
-import ErrorBoundary from "./pages/ErrorBoundary.jsx";
+import Home          from './pages/Home.jsx';
+import Shop          from './pages/Shop.jsx';
+import ProductDetails from './pages/ProductDetails.jsx';
+import About         from './pages/About.jsx';
+import Gallery       from './pages/Gallery.jsx';
+import FAQ           from './pages/FAQ.jsx';
+import Contact       from './pages/Contact.jsx';
 
 const router = createBrowserRouter([
   {
-    path: "/",
+    path: '/',
     element: <RootLayout />,
     errorElement: <ErrorBoundary />,
     children: [
-      { index: true, element: <Home /> },
-      { path: "shop", element: <Shop /> },
-      { path: "products/:id", element: <ProductDetails /> },
-      { path: "*", element: <NotFound /> },
+      { index: true,          element: <Home /> },
+      { path: 'shop',         element: <Shop /> },
+      { path: 'products/:id', element: <ProductDetails /> },
+      { path: 'about',        element: <About /> },
+      { path: 'gallery',      element: <Gallery /> },
+      { path: 'faq',          element: <FAQ /> },
+      { path: 'contact',      element: <Contact /> },
+      { path: '*',            element: <NotFound /> },
     ],
   },
 ]);
